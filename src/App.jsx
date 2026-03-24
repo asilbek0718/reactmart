@@ -11,12 +11,12 @@ import CartPage from './pages/CartPage';
 import WishlistPage from './pages/WishlistPage';
 import LoginPage from './pages/LoginPage';
 import SearchPage from './pages/SearchPage';
-//  Protected Route 
+
 const ProtectedRoute = ({ children }) => {
   const { isAuthenticated } = useAuth();
   return isAuthenticated ? children : <Navigate to='/login' replace />;
 };
-//  App Component 
+
 const AppContent = () => (
   <>
     <Navbar />
